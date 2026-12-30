@@ -137,8 +137,8 @@ def main():
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
     result = {}
     for theme in THEMES:
-        result[f"stats-{theme}.svg"] = metrics(profile, repos, calendar, theme, today)
-        result[f"snake-{theme}.svg"] = snake(calendar, theme)
+        result[f"activity-stats-{theme}.svg"] = metrics(profile, repos, calendar, theme, today)
+        result[f"activity-snake-{theme}.svg"] = snake(calendar, theme)
     for name, svg in result.items():
         ElementTree.fromstring(svg)
         (ASSETS / name).write_text(svg)

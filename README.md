@@ -74,15 +74,15 @@ The distributed-systems row describes academic learning, not production-level ex
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
-  <img alt="Public GitHub metrics, refreshed by GitHub Actions" src="./assets/stats-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-stats-light.svg">
+  <img alt="Public GitHub metrics, refreshed by GitHub Actions" src="./assets/activity-stats-dark.svg" width="100%">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg">
-  <img alt="Animated snake over the public contribution calendar" src="./assets/snake-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-snake-light.svg">
+  <img alt="Animated snake over the public contribution calendar" src="./assets/activity-snake-dark.svg" width="100%">
 </picture>
 
 </div>
