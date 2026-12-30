@@ -87,7 +87,7 @@ The distributed-systems row describes academic learning, not production-level ex
 
 </div>
 
-Public activity only; metrics use GitHub's API and are refreshed by [the profile workflow](https://github.com/gundvinu1/gundvinu1/actions). For the authoritative contribution history, see [my GitHub profile](https://github.com/gundvinu1).
+Publicly visible activity only. The initial snapshot is sourced from the public GitHub profile; subsequent metrics use GitHub's API and are refreshed by [the profile workflow](https://github.com/gundvinu1/gundvinu1/actions). For the authoritative contribution history, see [my GitHub profile](https://github.com/gundvinu1).
 
 ## Connect
 
